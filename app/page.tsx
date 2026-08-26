@@ -48,6 +48,38 @@ const processSteps = [
   },
 ];
 
+const qualityProtocol = [
+  {
+    number: '01',
+    name: 'Approve the standard',
+    copy: 'Reference sample, construction, weight, shade, width, finish, and performance are agreed and documented.',
+  },
+  {
+    number: '02',
+    name: 'Follow production',
+    copy: 'We stay close to the mill as the order progresses so issues surface before the final inspection.',
+  },
+  {
+    number: '03',
+    name: 'Inspect the shipment',
+    copy: 'Fabric is checked for construction, shade continuity, width, weave, finish, and agreed performance before dispatch.',
+  },
+  {
+    number: '04',
+    name: 'Report and release',
+    copy: 'Findings are shared clearly. Deviations are resolved, and only conforming fabric is approved to ship.',
+  },
+];
+
+const qualityChecks = [
+  'Construction',
+  'Weight',
+  'Shade',
+  'Width + weave',
+  'Finish',
+  'Performance',
+];
+
 const partnerBenefits = [
   {
     title: 'Quality control',
@@ -124,7 +156,8 @@ export default function Home() {
             <p className="hero-intro">
               A textile trading and sourcing partner connecting buyers across
               North America, Latin America, and global markets with trusted
-              mills in six key sourcing countries.
+              mills in six key sourcing countries—backed by documented quality
+              control before shipment.
             </p>
             <div className="hero-actions">
               <a className="button button-light" href="#contact">
@@ -143,8 +176,8 @@ export default function Home() {
           </div>
 
           <p className="hero-note">
-            Six-country mill network
-            <span>One point of contact</span>
+            Quality agreed before order
+            <span>Inspected before shipment</span>
           </p>
         </section>
 
@@ -156,6 +189,35 @@ export default function Home() {
             </span>
           ))}
         </div>
+
+        <section className="qc-commitment" aria-labelledby="qc-commitment-title">
+          <div className="qc-mark" aria-hidden="true">
+            <span>QC</span>
+            <small>Approval → Release</small>
+          </div>
+
+          <div className="qc-commitment-copy">
+            <p className="section-label">Quality control starts with the brief</p>
+            <h2 id="qc-commitment-title">
+              What gets approved is what must ship.
+            </h2>
+            <p>
+              Before an order moves forward, Inab aligns the measurable fabric
+              standard with the buyer and mill. We follow production, inspect
+              every order before dispatch, share the findings, and release only
+              fabric that meets the agreed brief.
+            </p>
+            <a className="arrow-link" href="#quality">
+              See the inspection protocol <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <div className="qc-checkline" aria-label="Quality inspection criteria">
+            {qualityChecks.map((check) => (
+              <span key={check}>{check}</span>
+            ))}
+          </div>
+        </section>
 
         <section className="fabric-section section-ecru" id="fabrics">
           <div className="section-kicker">
@@ -336,17 +398,27 @@ export default function Home() {
           <div className="quality-copy">
             <p className="section-label">Pre-shipment quality control</p>
             <h2 id="quality-title">Checked before it ships.</h2>
-            <p>
-              Every order follows a documented inspection protocol before it
-              leaves the mill. Findings are shared transparently, issues are
-              raised early, and only fabric meeting the brief is released.
-            </p>
-            <ul>
-              <li>Construction + weight</li>
-              <li>Shade + continuity</li>
-              <li>Width + weave</li>
-              <li>Finish + performance</li>
-            </ul>
+            <div className="quality-summary">
+              <p>
+                Quality is established at approval—not improvised at the end.
+                The accepted sample and technical requirements become the
+                standard used to assess the order.
+              </p>
+              <p>
+                Production is followed through the mill, then the shipment is
+                inspected and reported before release. Problems are raised
+                while they can still be resolved.
+              </p>
+            </div>
+            <ol className="quality-protocol">
+              {qualityProtocol.map((stage) => (
+                <li key={stage.number}>
+                  <span>{stage.number}</span>
+                  <h3>{stage.name}</h3>
+                  <p>{stage.copy}</p>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
 
