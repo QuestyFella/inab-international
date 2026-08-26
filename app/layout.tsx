@@ -13,28 +13,28 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     deploymentHost ? `https://${deploymentHost}` : 'http://localhost:3000',
   ),
-  title: 'Inab Denims — Denim is only the start',
+  title: 'Inab Denims — Global denim sourcing',
   description:
-    'Inab Denims develops character-rich denim from yarn strategy to final hand-feel for fashion labels around the world.',
+    'International textile trading and sourcing partner connecting buyers with trusted denim mills, quality control, and reliable delivery.',
   openGraph: {
-    title: 'Inab Denims — Denim is only the start',
+    title: 'Inab Denims — Global denim sourcing',
     description:
-      'Character-rich denim developed from yarn strategy to final hand-feel.',
+      'Premium denim sourced through trusted mills, with quality control and reliable delivery.',
     type: 'website',
     images: [
       {
         url: '/og.png',
         width: 1536,
         height: 1024,
-        alt: 'Inab Denims — Denim is only the start',
+        alt: 'Inab Denims — Global denim sourcing',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Inab Denims — Denim is only the start',
+    title: 'Inab Denims — Global denim sourcing',
     description:
-      'Character-rich denim developed from yarn strategy to final hand-feel.',
+      'Premium denim sourced through trusted mills, with quality control and reliable delivery.',
     images: ['/og.png'],
   },
 };

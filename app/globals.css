@@ -232,6 +232,7 @@ img {
 
 .hero h1 .hero-line-indent {
   margin-left: 0.48em;
+  font-size: 0.86em;
 }
 
 .hero-intro {
@@ -919,6 +920,13 @@ img {
   margin-left: 0.65em;
   color: transparent;
   -webkit-text-stroke: 1px rgba(255, 253, 248, 0.68);
+}
+
+.contact-intro {
+  max-width: 38rem;
+  margin: 2.4rem 0 0;
+  color: rgba(255, 253, 248, 0.72);
+  line-height: 1.75;
 }
 
 .contact-actions {

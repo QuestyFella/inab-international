@@ -1,61 +1,61 @@
 const fabricFamilies = [
   {
     name: 'Rigid / Selvedge',
-    brief: 'Focused twill, compact hand, and a deep base built to reveal its own history.',
+    brief: 'Authentic constructions sourced from specialist mills for premium five-pocket programs.',
     specs: '11–15 oz · Raw to one-wash',
   },
   {
     name: 'Comfort / Stretch',
-    brief: 'Easy movement with clean recovery and the surface character of authentic denim.',
+    brief: 'Commercial stretch qualities selected for movement, recovery, and a convincing denim face.',
     specs: '8–12 oz · Comfort to power stretch',
   },
   {
     name: 'Vintage / Character',
-    brief: 'Slub, nep, salt-and-pepper, and cast developed around the wash destination.',
-    specs: 'Open textures · Wash-led design',
+    brief: 'Slub, nep, salt-and-pepper, and cast options matched to the intended wash direction.',
+    specs: 'Open textures · Wash-led sourcing',
   },
   {
     name: 'Recycled / Blended',
-    brief: 'Reclaimed fibers balanced for strength, hand-feel, and a credible denim face.',
-    specs: 'Custom fiber strategies',
+    brief: 'Recycled and blended qualities sourced against your performance, hand-feel, and price brief.',
+    specs: 'Program-specific fiber options',
   },
 ];
 
 const processSteps = [
   {
     number: '01',
-    name: 'Fiber',
-    copy: 'We start with the hand, strength, and wear story the finished garment needs.',
+    name: 'Brief',
+    copy: 'We define construction, weight, shade, performance, target price, and delivery needs.',
   },
   {
     number: '02',
-    name: 'Indigo',
-    copy: 'Shade, cast, and penetration are tuned for the wash direction—not chosen in isolation.',
+    name: 'Source',
+    copy: 'We identify the right partner mill, present relevant qualities, and coordinate sampling.',
   },
   {
     number: '03',
-    name: 'Weave',
-    copy: 'Construction, tension, and yarn character give the cloth its movement and face.',
+    name: 'Assure',
+    copy: 'Construction, shade, width, finish, and performance are checked against the approved brief.',
   },
   {
     number: '04',
-    name: 'Finish',
-    copy: 'The last mill touch sets the hand-feel, stability, and performance your maker receives.',
+    name: 'Deliver',
+    copy: 'We follow production, documentation, logistics, and shipment through to final delivery.',
   },
 ];
 
-const impactLenses = [
+const partnerBenefits = [
   {
-    title: 'Water',
-    copy: 'Set the wash destination early, then develop shade and finish around a leaner process.',
+    title: 'Access',
+    copy: 'A focused network of specialist mills gives you breadth without a fragmented search.',
   },
   {
-    title: 'Fiber',
-    copy: 'Choose recycled and preferred inputs where they improve the whole fabric—not only the label.',
+    title: 'Control',
+    copy: 'Sampling, production follow-up, and pre-shipment checks keep the approved brief intact.',
   },
   {
-    title: 'Wear',
-    copy: 'Build for recovery, color evolution, and a life beyond the first season.',
+    title: 'Continuity',
+    copy: 'One responsive contact carries context from first enquiry through repeat orders.',
   },
 ];
 
@@ -78,9 +78,9 @@ export default function Home() {
 
         <nav className="primary-nav" aria-label="Primary navigation">
           <a href="#fabrics">Fabrics</a>
-          <a href="#process">Process</a>
-          <a href="#impact">Impact</a>
-          <a href="#studio">Studio</a>
+          <a href="#process">Sourcing</a>
+          <a href="#quality">Quality</a>
+          <a href="#studio">Network</a>
         </nav>
 
         <a className="header-cta" href="#contact">
@@ -99,22 +99,22 @@ export default function Home() {
           <div className="hero-shade" aria-hidden="true" />
 
           <div className="hero-copy">
-            <p className="eyebrow">Inab Denims / International textile partner</p>
+            <p className="eyebrow">Inab Denims / Global textile sourcing</p>
             <h1 id="hero-title">
-              <span className="hero-line-solid">Denim is</span>
-              <span className="hero-line-outline">only the</span>
-              <span className="hero-line-outline hero-line-indent">start.</span>
+              <span className="hero-line-solid">Premium</span>
+              <span className="hero-line-outline">denim.</span>
+              <span className="hero-line-outline hero-line-indent">Sourced right.</span>
             </h1>
             <p className="hero-intro">
-              From yarn strategy to final hand-feel, we develop denim for
-              labels that expect more from blue.
+              An international textile trading partner connecting fashion
+              brands, wholesalers, and garment makers with trusted denim mills.
             </p>
             <div className="hero-actions">
-              <a className="button button-light" href="#fabrics">
-                Explore the fabric <span aria-hidden="true">↓</span>
+              <a className="button button-light" href="#contact">
+                Begin sourcing <span aria-hidden="true">↗</span>
               </a>
-              <a className="text-link" href="#contact">
-                Develop with Inab <span aria-hidden="true">↗</span>
+              <a className="text-link" href="#fabrics">
+                Explore fabrics <span aria-hidden="true">↓</span>
               </a>
             </div>
           </div>
@@ -127,8 +127,8 @@ export default function Home() {
           </div>
 
           <p className="hero-note">
-            Engineered character
-            <span>Fiber → Finish</span>
+            One accountable partner
+            <span>Sampling → Shipment</span>
           </p>
         </section>
 
@@ -151,11 +151,11 @@ export default function Home() {
           </div>
 
           <div className="fabric-heading">
-            <h2>Built for the brief, not the shelf.</h2>
+            <h2>A curated denim range, selected for your market.</h2>
             <p>
-              Weight is only the beginning. We tune yarn, construction, cast,
-              touch, and recovery around the garment you want to make—and the
-              way you want it to age.
+              We source woven and blended denim through trusted partner mills,
+              matching construction, shade, hand-feel, performance, price, and
+              delivery to the needs of each program.
             </p>
           </div>
 
@@ -167,8 +167,8 @@ export default function Home() {
                 loading="lazy"
               />
               <figcaption>
-                <span>Raw character</span>
-                <span>Visible twill / clean edge</span>
+                <span>Partner mill selection</span>
+                <span>Quality / character / value</span>
               </figcaption>
             </figure>
 
@@ -189,14 +189,15 @@ export default function Home() {
             <p className="section-label">The wash library</p>
             <h2 id="wash-title">
               One blue.
-              <span>A thousand lives.</span>
+              <span>Many market directions.</span>
             </h2>
             <p>
-              We develop the base cloth and wash destination together, so every
-              fade, cast, and high-low feels intentional from the first sample.
+              Share a wash reference, target shade, or garment direction. We
+              source the right base cloth, coordinate sampling, and follow the
+              approved standard through production.
             </p>
             <a className="arrow-link" href="#contact">
-              Build a custom shade <span aria-hidden="true">↗</span>
+              Share a sourcing brief <span aria-hidden="true">↗</span>
             </a>
           </div>
 
@@ -226,11 +227,12 @@ export default function Home() {
 
           <div className="process-content">
             <div className="process-heading">
-              <p className="section-label">Fiber to finish</p>
-              <h2 id="process-title">Indigo, controlled.</h2>
+              <p className="section-label">One accountable relationship</p>
+              <h2 id="process-title">From brief to shipment.</h2>
               <p>
-                The best denim still needs judgment at every handoff. We keep
-                the brief intact from the first fiber choice to the final roll.
+                Textile sourcing has many moving parts. Inab brings product
+                search, mill coordination, quality follow-up, and logistics
+                into one clear line of responsibility.
               </p>
             </div>
 
@@ -262,39 +264,40 @@ export default function Home() {
           </div>
 
           <div className="studio-copy">
-            <p className="section-label">Built in dialogue</p>
-            <h2>Bring us a mood. Leave with a material.</h2>
+            <p className="section-label">Our sourcing network</p>
+            <h2>Your brief. The right mill. A clear route to market.</h2>
             <p className="studio-lead">
-              Our development team translates silhouette, wash references, and
-              performance needs into a denim your makers can work with.
+              We connect buyers with mills chosen for the product—not simply
+              the lowest quote. Every option is considered for capability,
+              consistency, commercial fit, and delivery.
             </p>
 
             <dl className="studio-list">
               <div>
-                <dt>Yarn + construction</dt>
-                <dd>Build the face, weight, strength, and drape together.</dd>
+                <dt>Product + samples</dt>
+                <dd>Translate references and technical needs into relevant fabric options.</dd>
               </div>
               <div>
-                <dt>Shade + cast</dt>
-                <dd>Tune indigo for the garment’s planned wash journey.</dd>
+                <dt>Mill selection</dt>
+                <dd>Match each program with a supplier equipped to deliver it consistently.</dd>
               </div>
               <div>
-                <dt>Hand + recovery</dt>
-                <dd>Balance comfort with the authentic response of denim.</dd>
+                <dt>Commercial alignment</dt>
+                <dd>Balance specification, target price, minimums, and lead time early.</dd>
               </div>
               <div>
-                <dt>Sample + refine</dt>
-                <dd>Read the cloth in garment form, then sharpen the result.</dd>
+                <dt>Shipment coordination</dt>
+                <dd>Keep production, documents, and delivery moving on one shared timeline.</dd>
               </div>
             </dl>
 
             <a className="button button-ink" href="#contact">
-              Start a development <span aria-hidden="true">↗</span>
+              Discuss your sourcing needs <span aria-hidden="true">↗</span>
             </a>
           </div>
         </section>
 
-        <section className="quality-section" aria-labelledby="quality-title">
+        <section className="quality-section" id="quality" aria-labelledby="quality-title">
           <figure className="quality-image media-frame">
             <img
               src="/images/inab-quality-lab.png"
@@ -304,39 +307,39 @@ export default function Home() {
           </figure>
 
           <div className="quality-copy">
-            <p className="section-label">Measured by hand and eye</p>
-            <h2 id="quality-title">Consistency without flattening the character.</h2>
+            <p className="section-label">Pre-shipment quality control</p>
+            <h2 id="quality-title">Checked before it ships.</h2>
             <p>
-              Shade, surface, stretch, shrinkage, and hand-feel are checked as
-              one system. The result stays dependable without losing the
-              irregularities that make denim feel alive.
+              Every order is checked against the approved standard before it
+              leaves the mill. Reports are shared clearly, issues are raised
+              early, and only conforming fabric is released for shipment.
             </p>
             <ul>
-              <li>Shade continuity</li>
-              <li>Dimensional stability</li>
-              <li>Performance recovery</li>
-              <li>Wash response</li>
+              <li>Construction + weight</li>
+              <li>Shade + continuity</li>
+              <li>Width + weave</li>
+              <li>Finish + performance</li>
             </ul>
           </div>
         </section>
 
         <section className="impact-section section-ecru" id="impact">
           <div className="impact-heading">
-            <p className="section-label">Lower-impact by design</p>
-            <h2>Less is a material decision.</h2>
+            <p className="section-label">Why source with Inab</p>
+            <h2>Global reach. Personal accountability.</h2>
             <p>
-              Better inputs matter. So does what happens next. We evaluate
-              every development across water, fiber, and wear—before the first
-              production roll.
+              We are more than a fabric supplier. We stay close to the buyer,
+              the mill, and the order—building long-term business through
+              reliable follow-up and clear communication.
             </p>
           </div>
 
           <div className="impact-grid">
-            {impactLenses.map((lens) => (
-              <article key={lens.title}>
+            {partnerBenefits.map((benefit) => (
+              <article key={benefit.title}>
                 <span aria-hidden="true" />
-                <h3>{lens.title}</h3>
-                <p>{lens.copy}</p>
+                <h3>{benefit.title}</h3>
+                <p>{benefit.copy}</p>
               </article>
             ))}
           </div>
@@ -344,28 +347,32 @@ export default function Home() {
 
         <section className="contact-section" id="contact" aria-labelledby="contact-title">
           <div className="contact-meta">
-            <span>New developments</span>
-            <span>Seasonal programs</span>
-            <span>Private label</span>
+            <span>Reference samples</span>
+            <span>Sourcing enquiries</span>
+            <span>Program support</span>
           </div>
           <div className="contact-main">
-            <p className="section-label">Begin with the brief</p>
+            <p className="section-label">Start a conversation</p>
             <h2 id="contact-title">
-              Bring us the garment
-              <span>you haven’t made yet.</span>
+              Send the brief.
+              <span>Build a long partnership.</span>
             </h2>
+            <p className="contact-intro">
+              We’ll share relevant samples, discuss your sourcing requirements,
+              and map the clearest route from enquiry to shipment.
+            </p>
             <div className="contact-actions">
               <a
                 className="button button-copper"
-                href="mailto:hello@inabdenims.com?subject=Fabric%20development%20brief"
+                href="mailto:hello@inabdenims.com?subject=Fabric%20sourcing%20enquiry"
               >
-                Start a fabric brief <span aria-hidden="true">↗</span>
+                Request samples <span aria-hidden="true">↗</span>
               </a>
               <a
                 className="arrow-link"
-                href="mailto:hello@inabdenims.com?subject=Swatch%20request"
+                href="mailto:hello@inabdenims.com?subject=Sourcing%20meeting"
               >
-                Request swatches <span aria-hidden="true">↗</span>
+                Schedule a meeting <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
@@ -375,13 +382,13 @@ export default function Home() {
       <footer className="site-footer">
         <div className="footer-brand">
           <span>INAB</span>
-          <small>Denims / Material development</small>
+          <small>Denims / Global textile sourcing</small>
         </div>
         <div className="footer-links">
           <a href="#fabrics">Fabrics</a>
-          <a href="#process">Process</a>
-          <a href="#impact">Impact</a>
-          <a href="#studio">Studio</a>
+          <a href="#process">Sourcing</a>
+          <a href="#quality">Quality</a>
+          <a href="#studio">Network</a>
         </div>
         <div className="footer-contact">
           <a href="mailto:hello@inabdenims.com">hello@inabdenims.com</a>
