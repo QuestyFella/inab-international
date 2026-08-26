@@ -93,8 +93,8 @@ img {
 
 .brand-sub {
   font-family: var(--utility);
-  font-size: 0.62rem;
-  letter-spacing: 0.18em;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
 }
 
@@ -103,8 +103,8 @@ img {
   align-items: center;
   gap: clamp(1.5rem, 3vw, 3.4rem);
   font-family: var(--utility);
-  font-size: 0.64rem;
-  letter-spacing: 0.13em;
+  font-size: 0.69rem;
+  letter-spacing: 0.11em;
   text-transform: uppercase;
 }
 
@@ -138,8 +138,8 @@ img {
   padding: 0.8rem 1rem;
   border: 1px solid var(--line);
   font-family: var(--utility);
-  font-size: 0.62rem;
-  letter-spacing: 0.1em;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   transition: background 180ms ease, color 180ms ease;
 }
@@ -191,8 +191,8 @@ img {
 .eyebrow {
   margin: 0 0 1.8rem;
   font-family: var(--utility);
-  font-size: 0.66rem;
-  letter-spacing: 0.16em;
+  font-size: 0.71rem;
+  letter-spacing: 0.13em;
   line-height: 1.6;
   text-transform: uppercase;
 }
@@ -258,8 +258,8 @@ img {
   min-width: 210px;
   padding: 1rem 1.15rem;
   font-family: var(--utility);
-  font-size: 0.66rem;
-  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
   transition: transform 180ms ease, background 180ms ease;
 }
@@ -275,8 +275,8 @@ img {
 
 .text-link {
   font-family: var(--utility);
-  font-size: 0.67rem;
-  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
 }
 
@@ -288,8 +288,8 @@ img {
   display: flex;
   gap: 1.5rem;
   font-family: var(--utility);
-  font-size: 0.58rem;
-  letter-spacing: 0.14em;
+  font-size: 0.65rem;
+  letter-spacing: 0.11em;
   text-transform: uppercase;
 }
 
@@ -306,8 +306,8 @@ img {
   left: 4.5vw;
   margin: 0;
   font-family: var(--utility);
-  font-size: 0.58rem;
-  letter-spacing: 0.12em;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
@@ -351,9 +351,9 @@ img {
 .fabric-family > span,
 .contact-meta {
   font-family: var(--utility);
-  font-size: 0.62rem;
-  letter-spacing: 0.13em;
-  line-height: 1.6;
+  font-size: 0.69rem;
+  letter-spacing: 0.1em;
+  line-height: 1.7;
   text-transform: uppercase;
 }
 
@@ -445,8 +445,8 @@ img {
   margin: 1.5rem 0 0 0.5rem;
   color: var(--copper);
   font-family: var(--utility);
-  font-size: 0.62rem;
-  letter-spacing: 0.13em;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
@@ -482,8 +482,8 @@ img {
   padding: 1rem 0.8rem;
   color: rgba(255, 253, 248, 0.72);
   font-family: var(--utility);
-  font-size: 0.58rem;
-  letter-spacing: 0.08em;
+  font-size: 0.63rem;
+  letter-spacing: 0.06em;
   text-align: center;
   text-transform: uppercase;
 }
@@ -596,7 +596,7 @@ img {
 .fabric-family p {
   margin: 0;
   color: rgba(7, 23, 41, 0.72);
-  font-size: 0.9rem;
+  font-size: 0.96rem;
   line-height: 1.7;
 }
 
@@ -642,8 +642,8 @@ img {
   padding: 0.8rem 0;
   border-bottom: 1px solid currentColor;
   font-family: var(--utility);
-  font-size: 0.66rem;
-  letter-spacing: 0.1em;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   transition: color 180ms ease;
 }
@@ -742,8 +742,8 @@ img {
 
 .process-steps li > span {
   font-family: var(--utility);
-  font-size: 0.6rem;
-  letter-spacing: 0.12em;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
   color: var(--copper);
 }
 
@@ -760,7 +760,7 @@ img {
 .process-steps p {
   margin: 0;
   color: rgba(255, 253, 248, 0.68);
-  font-size: 0.82rem;
+  font-size: 0.89rem;
   line-height: 1.65;
 }
 
@@ -828,8 +828,8 @@ img {
 .network-reach span {
   color: var(--copper);
   font-family: var(--utility);
-  font-size: 0.58rem;
-  letter-spacing: 0.1em;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
@@ -847,7 +847,7 @@ img {
   align-items: baseline;
   margin: 1.25rem 0 0;
   color: rgba(7, 23, 41, 0.72);
-  font-size: 0.78rem;
+  font-size: 0.86rem;
   line-height: 1.6;
 }
 
@@ -882,7 +882,7 @@ img {
 .studio-list dd {
   margin: 0;
   color: rgba(7, 23, 41, 0.67);
-  font-size: 0.84rem;
+  font-size: 0.91rem;
   line-height: 1.65;
 }
 
@@ -953,8 +953,8 @@ img {
 .quality-protocol li > span {
   color: var(--copper);
   font-family: var(--utility);
-  font-size: 0.58rem;
-  letter-spacing: 0.08em;
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
 }
 
 .quality-protocol h3 {
@@ -970,7 +970,7 @@ img {
 .quality-protocol p {
   margin: 0;
   color: rgba(255, 253, 248, 0.64);
-  font-size: 0.74rem;
+  font-size: 0.82rem;
   line-height: 1.55;
 }
 
@@ -1037,7 +1037,7 @@ img {
   max-width: 25rem;
   margin: 0;
   color: rgba(7, 23, 41, 0.68);
-  font-size: 0.9rem;
+  font-size: 0.96rem;
   line-height: 1.7;
 }
 
@@ -1126,8 +1126,8 @@ img {
 .footer-links,
 .footer-contact {
   font-family: var(--utility);
-  font-size: 0.58rem;
-  letter-spacing: 0.1em;
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
   line-height: 1.7;
   text-transform: uppercase;
 }
@@ -1206,7 +1206,7 @@ img {
 
   .header-cta {
     padding: 0.7rem 0.8rem;
-    font-size: 0.55rem;
+    font-size: 0.64rem;
   }
 
   .hero-image {
@@ -1510,7 +1510,7 @@ img {
   .wash-image figcaption {
     gap: 0.55rem;
     padding: 0.75rem;
-    font-size: 0.5rem;
+    font-size: 0.58rem;
   }
 
   .process-section,
