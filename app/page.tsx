@@ -364,13 +364,13 @@ export default function Home() {
             <div className="contact-actions">
               <a
                 className="button button-copper"
-                href="mailto:hello@inabdenims.com?subject=Fabric%20sourcing%20enquiry"
+                href="mailto:mazhar@inabdenim.com?subject=Fabric%20sourcing%20enquiry"
               >
                 Request samples <span aria-hidden="true">↗</span>
               </a>
               <a
                 className="arrow-link"
-                href="mailto:hello@inabdenims.com?subject=Sourcing%20meeting"
+                href="mailto:mazhar@inabdenim.com?subject=Sourcing%20meeting"
               >
                 Schedule a meeting <span aria-hidden="true">↗</span>
               </a>
@@ -391,7 +391,7 @@ export default function Home() {
           <a href="#studio">Network</a>
         </div>
         <div className="footer-contact">
-          <a href="mailto:hello@inabdenims.com">hello@inabdenims.com</a>
+          <a href="mailto:mazhar@inabdenim.com">mazhar@inabdenim.com</a>
           <span>© 2026 Inab Denims</span>
         </div>
       </footer>
