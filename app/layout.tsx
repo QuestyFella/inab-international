@@ -6,7 +6,13 @@ import '@fontsource-variable/manrope';
 import '@fontsource/ibm-plex-mono/400.css';
 import './globals.css';
 
+const deploymentHost =
+  process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
+
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    deploymentHost ? `https://${deploymentHost}` : 'http://localhost:3000',
+  ),
   title: 'Inab Denims — Denim is only the start',
   description:
     'Inab Denims develops character-rich denim from yarn strategy to final hand-feel for fashion labels around the world.',
