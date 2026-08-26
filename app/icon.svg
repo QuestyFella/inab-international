@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>INAB Denims</title>
+  <rect width="64" height="64" rx="14" fill="#071729"/>
+  <rect x="10" y="9" width="3" height="46" rx="1.5" fill="#c84034"/>
+  <path d="M18 12h27v8h-8v24h8v8H18v-8h8V20h-8z" fill="#fffdf8"/>
+  <path d="M51 14v7m0 7v8m0 7v7" stroke="#c66a3a" stroke-linecap="round" stroke-width="3"/>
+</svg>

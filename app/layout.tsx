@@ -8,6 +8,10 @@ import './globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.inabdenim.com'),
+  icons: {
+    icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],
+    shortcut: '/icon.svg',
+  },
   title: 'INAB Denims — Global textile sourcing',
   description:
     'Canada-based textile sourcing for denim, suiting, and shirting, with documented quality control across a trusted six-country mill network.',
