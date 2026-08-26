@@ -119,7 +119,7 @@ export default function Home() {
       </div>
 
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Inab Denims home">
+        <a className="brand" href="#top" aria-label="INAB Denims home">
           <span className="brand-mark">INAB</span>
           <span className="brand-sub">Denims</span>
         </a>
@@ -181,7 +181,7 @@ export default function Home() {
           </p>
         </section>
 
-        <div className="capability-band" aria-label="Inab sourcing countries">
+        <div className="capability-band" aria-label="INAB sourcing countries">
           {sourcingCountries.map((country) => (
             <span className="country-route" key={country}>
               {country}
@@ -202,7 +202,7 @@ export default function Home() {
               What gets approved is what must ship.
             </h2>
             <p>
-              Before an order moves forward, Inab aligns the measurable fabric
+              Before an order moves forward, INAB aligns the measurable fabric
               standard with the buyer and mill. We follow production, inspect
               every order before dispatch, share the findings, and release only
               fabric that meets the agreed brief.
@@ -305,7 +305,7 @@ export default function Home() {
               <p className="section-label">One accountable relationship</p>
               <h2 id="process-title">From brief to shipment.</h2>
               <p>
-                Inab brings product development, mill selection, quality
+                INAB brings product development, mill selection, quality
                 assurance, logistics coordination, and shipment execution into
                 one clear line of responsibility.
               </p>
@@ -424,10 +424,10 @@ export default function Home() {
 
         <section className="impact-section section-ecru" id="impact">
           <div className="impact-heading">
-            <p className="section-label">Why source with Inab</p>
+            <p className="section-label">Why source with INAB</p>
             <h2>Global reach. Personal accountability.</h2>
             <p>
-              Direct mill sourcing can fragment responsibility. Inab keeps the
+              Direct mill sourcing can fragment responsibility. INAB keeps the
               buyer, the mill, and the order connected through clear follow-up,
               protected relationships, and practical commercial support.
             </p>
@@ -491,7 +491,7 @@ export default function Home() {
         </div>
         <div className="footer-contact">
           <a href="mailto:mazhar@inabdenim.com">mazhar@inabdenim.com</a>
-          <span>© 2026 Inab Denims</span>
+          <span>© 2026 INAB Denims</span>
         </div>
       </footer>
     </>

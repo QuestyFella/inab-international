@@ -8,11 +8,11 @@ import './globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.inabdenim.com'),
-  title: 'Inab Denims — Global textile sourcing',
+  title: 'INAB Denims — Global textile sourcing',
   description:
     'Canada-based textile sourcing for denim, suiting, and shirting, with documented quality control across a trusted six-country mill network.',
   openGraph: {
-    title: 'Inab Denims — Global textile sourcing',
+    title: 'INAB Denims — Global textile sourcing',
     description:
       'Denim, suiting, and shirting sourced across six countries with documented pre-shipment quality control.',
     type: 'website',
@@ -21,13 +21,13 @@ export const metadata: Metadata = {
         url: '/og.png',
         width: 1536,
         height: 1024,
-        alt: 'Inab Denims — Global textile sourcing',
+        alt: 'INAB Denims — Global textile sourcing',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Inab Denims — Global textile sourcing',
+    title: 'INAB Denims — Global textile sourcing',
     description:
       'Global textile sourcing with documented quality control before shipment.',
     images: ['/og.png'],
