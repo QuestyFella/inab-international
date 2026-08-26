@@ -1,36 +1,40 @@
 const fabricFamilies = [
   {
-    name: 'Rigid / Selvedge',
-    brief: 'Authentic constructions sourced from specialist mills for premium five-pocket programs.',
-    specs: '11–15 oz · Raw to one-wash',
+    name: 'Premium Denim',
+    brief: 'Rope- and slasher-dyed indigo selected for shade consistency, character, and wash performance.',
+    specs: 'Rigid / stretch / slub / recycled',
   },
   {
-    name: 'Comfort / Stretch',
-    brief: 'Commercial stretch qualities selected for movement, recovery, and a convincing denim face.',
-    specs: '8–12 oz · Comfort to power stretch',
+    name: 'Suiting Fabrics',
+    brief: 'Refined wools, blends, and structured woven qualities sourced for drape, depth, and a polished hand.',
+    specs: 'Wool / blends / structured weaves',
   },
   {
-    name: 'Vintage / Character',
-    brief: 'Slub, nep, salt-and-pepper, and cast options matched to the intended wash direction.',
-    specs: 'Open textures · Wash-led sourcing',
+    name: 'Fine Shirting',
+    brief: 'Crisp poplins, soft Oxfords, and yarn-dyed constructions chosen for comfort and lasting clarity.',
+    specs: 'Poplin / Oxford / yarn-dyed',
   },
-  {
-    name: 'Recycled / Blended',
-    brief: 'Recycled and blended qualities sourced against your performance, hand-feel, and price brief.',
-    specs: 'Program-specific fiber options',
-  },
+];
+
+const sourcingCountries = [
+  'India',
+  'Pakistan',
+  'China',
+  'Vietnam',
+  'Bangladesh',
+  'Cambodia',
 ];
 
 const processSteps = [
   {
     number: '01',
-    name: 'Brief',
-    copy: 'We define construction, weight, shade, performance, target price, and delivery needs.',
+    name: 'Develop',
+    copy: 'We translate references, specifications, target price, and delivery needs into a clear sourcing brief.',
   },
   {
     number: '02',
-    name: 'Source',
-    copy: 'We identify the right partner mill, present relevant qualities, and coordinate sampling.',
+    name: 'Select',
+    copy: 'We match the program with the right partner mill, present relevant qualities, and coordinate samples.',
   },
   {
     number: '03',
@@ -46,16 +50,28 @@ const processSteps = [
 
 const partnerBenefits = [
   {
-    title: 'Access',
-    copy: 'A focused network of specialist mills gives you breadth without a fragmented search.',
+    title: 'Quality control',
+    copy: 'Orders are professionally checked against the approved standard before dispatch.',
   },
   {
-    title: 'Control',
-    copy: 'Sampling, production follow-up, and pre-shipment checks keep the approved brief intact.',
+    title: 'Price continuity',
+    copy: 'Commercial terms are aligned early, with clearer pricing across ongoing programs.',
   },
   {
-    title: 'Continuity',
-    copy: 'One responsive contact carries context from first enquiry through repeat orders.',
+    title: 'Timely shipments',
+    copy: 'Close production follow-up keeps milestones visible and delivery plans moving.',
+  },
+  {
+    title: 'Single contact',
+    copy: 'One responsive relationship carries context across mills, samples, orders, and documents.',
+  },
+  {
+    title: 'Buyer protection',
+    copy: 'Sourcing channels, customer information, and market relationships are treated confidentially.',
+  },
+  {
+    title: 'End to end',
+    copy: 'Development, mill selection, quality follow-up, logistics, and shipment stay under one roof.',
   },
 ];
 
@@ -99,15 +115,16 @@ export default function Home() {
           <div className="hero-shade" aria-hidden="true" />
 
           <div className="hero-copy">
-            <p className="eyebrow">Inab Denims / Global textile sourcing</p>
+            <p className="eyebrow">Canada based / Global textile sourcing</p>
             <h1 id="hero-title">
               <span className="hero-line-solid">Premium</span>
               <span className="hero-line-outline">denim.</span>
               <span className="hero-line-outline hero-line-indent">Sourced right.</span>
             </h1>
             <p className="hero-intro">
-              An international textile trading partner connecting fashion
-              brands, wholesalers, and garment makers with trusted denim mills.
+              A textile trading and sourcing partner connecting buyers across
+              North America, Latin America, and global markets with trusted
+              mills in six key sourcing countries.
             </p>
             <div className="hero-actions">
               <a className="button button-light" href="#contact">
@@ -120,42 +137,38 @@ export default function Home() {
           </div>
 
           <div className="hero-spec" aria-label="Fabric capabilities">
-            <span>Raw</span>
-            <span>Stretch</span>
-            <span>Recycled</span>
-            <span>Selvedge</span>
+            <span>Denim</span>
+            <span>Suiting</span>
+            <span>Shirting</span>
           </div>
 
           <p className="hero-note">
-            One accountable partner
-            <span>Sampling → Shipment</span>
+            Six-country mill network
+            <span>One point of contact</span>
           </p>
         </section>
 
-        <div className="capability-band" aria-label="Inab capabilities">
-          <span>Rigid</span>
-          <i aria-hidden="true">✦</i>
-          <span>Comfort</span>
-          <i aria-hidden="true">✦</i>
-          <span>Performance</span>
-          <i aria-hidden="true">✦</i>
-          <span>Recycled</span>
-          <i aria-hidden="true">✦</i>
-          <span>Selvedge</span>
+        <div className="capability-band" aria-label="Inab sourcing countries">
+          {sourcingCountries.map((country) => (
+            <span className="country-route" key={country}>
+              {country}
+              <i aria-hidden="true">✦</i>
+            </span>
+          ))}
         </div>
 
         <section className="fabric-section section-ecru" id="fabrics">
           <div className="section-kicker">
-            <span>The fabric</span>
-            <span>Design-led development</span>
+            <span>The portfolio</span>
+            <span>Denim / Suiting / Shirting</span>
           </div>
 
           <div className="fabric-heading">
-            <h2>A curated denim range, selected for your market.</h2>
+            <h2>A focused textile range, sourced for your market.</h2>
             <p>
-              We source woven and blended denim through trusted partner mills,
-              matching construction, shade, hand-feel, performance, price, and
-              delivery to the needs of each program.
+              Premium denim, refined suiting, and fine shirting sourced through
+              partner mills and vetted at every stage—so what arrives matches
+              the quality, commercial, and delivery brief.
             </p>
           </div>
 
@@ -167,8 +180,8 @@ export default function Home() {
                 loading="lazy"
               />
               <figcaption>
-                <span>Partner mill selection</span>
-                <span>Quality / character / value</span>
+                <span>Partner mill portfolio</span>
+                <span>Quality / commercial fit / delivery</span>
               </figcaption>
             </figure>
 
@@ -230,9 +243,9 @@ export default function Home() {
               <p className="section-label">One accountable relationship</p>
               <h2 id="process-title">From brief to shipment.</h2>
               <p>
-                Textile sourcing has many moving parts. Inab brings product
-                search, mill coordination, quality follow-up, and logistics
-                into one clear line of responsibility.
+                Inab brings product development, mill selection, quality
+                assurance, logistics coordination, and shipment execution into
+                one clear line of responsibility.
               </p>
             </div>
 
@@ -257,19 +270,33 @@ export default function Home() {
                 loading="lazy"
               />
               <figcaption>
-                <span>Development studio</span>
-                <span>Brief → Cloth</span>
+                <span>Canada-based trading desk</span>
+                <span>Brief → Market</span>
               </figcaption>
             </figure>
           </div>
 
           <div className="studio-copy">
-            <p className="section-label">Our sourcing network</p>
+            <p className="section-label">Our six-country sourcing network</p>
             <h2>Your brief. The right mill. A clear route to market.</h2>
             <p className="studio-lead">
-              We connect buyers with mills chosen for the product—not simply
-              the lowest quote. Every option is considered for capability,
-              consistency, commercial fit, and delivery.
+              Our partner network spans six established textile markets. Mills
+              are selected for the product, with capability, consistency,
+              commercial fit, and delivery considered together.
+            </p>
+
+            <div className="network-countries" aria-label="Sourcing countries">
+              {sourcingCountries.map((country, index) => (
+                <div key={country}>
+                  <span>{String(index + 1).padStart(2, '0')}</span>
+                  <strong>{country}</strong>
+                </div>
+              ))}
+            </div>
+
+            <p className="network-reach">
+              <span>Buyer markets</span>
+              North America / Latin America / Global programs
             </p>
 
             <dl className="studio-list">
@@ -310,9 +337,9 @@ export default function Home() {
             <p className="section-label">Pre-shipment quality control</p>
             <h2 id="quality-title">Checked before it ships.</h2>
             <p>
-              Every order is checked against the approved standard before it
-              leaves the mill. Reports are shared clearly, issues are raised
-              early, and only conforming fabric is released for shipment.
+              Every order follows a documented inspection protocol before it
+              leaves the mill. Findings are shared transparently, issues are
+              raised early, and only fabric meeting the brief is released.
             </p>
             <ul>
               <li>Construction + weight</li>
@@ -328,9 +355,9 @@ export default function Home() {
             <p className="section-label">Why source with Inab</p>
             <h2>Global reach. Personal accountability.</h2>
             <p>
-              We are more than a fabric supplier. We stay close to the buyer,
-              the mill, and the order—building long-term business through
-              reliable follow-up and clear communication.
+              Direct mill sourcing can fragment responsibility. Inab keeps the
+              buyer, the mill, and the order connected through clear follow-up,
+              protected relationships, and practical commercial support.
             </p>
           </div>
 
@@ -347,9 +374,9 @@ export default function Home() {
 
         <section className="contact-section" id="contact" aria-labelledby="contact-title">
           <div className="contact-meta">
-            <span>Reference samples</span>
-            <span>Sourcing enquiries</span>
-            <span>Program support</span>
+            <span>Canada based</span>
+            <span>Six sourcing countries</span>
+            <span>Sampling to shipment</span>
           </div>
           <div className="contact-main">
             <p className="section-label">Start a conversation</p>
@@ -382,7 +409,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="footer-brand">
           <span>INAB</span>
-          <small>Denims / Global textile sourcing</small>
+          <small>Denim / Suiting / Shirting sourcing</small>
         </div>
         <div className="footer-links">
           <a href="#fabrics">Fabrics</a>
